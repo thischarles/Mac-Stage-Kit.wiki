@@ -24,7 +24,7 @@ The physical LED pattern is like this:
 
 For red and green:
 	L8	R1
-L4			R2
+>L4			R2
 L2			R4
 	L1	R8
 
